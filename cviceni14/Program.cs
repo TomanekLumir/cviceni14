@@ -14,6 +14,7 @@ class Program
         {
             Console.WriteLine("cislo je sude");
         }
-        
+
+        Console.WriteLine(cislo);
     }
 }
