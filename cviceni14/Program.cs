@@ -1,4 +1,6 @@
-﻿namespace cviceni14;
+﻿using System.Globalization;
+
+namespace cviceni14;
 
 class Program
 {
@@ -6,5 +8,12 @@ class Program
     {
         Console.WriteLine("Hello, World!");
         Console.WriteLine("ahoj svete!");
+        
+        int cislo = 5;
+        if (cislo % 2 == 0)
+        {
+            Console.WriteLine("cislo je sude");
+        }
+        
     }
 }
